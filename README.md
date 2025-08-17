@@ -1,1 +1,1 @@
-The model was fine tuned using google colab.
+The model was fine tuned in google colab.
